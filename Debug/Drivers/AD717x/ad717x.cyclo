@@ -18,4 +18,4 @@
 ../Drivers/AD717x/ad717x.c:682:9:AD717X_UpdateCRCSetting	6
 ../Drivers/AD717x/ad717x.c:711:9:ad717x_configure_device_odr	3
 ../Drivers/AD717x/ad717x.c:744:9:AD717X_Init	23
-../Drivers/AD717x/ad717x.c:865:9:AD717X_remove	1
+../Drivers/AD717x/ad717x.c:864:9:AD717X_remove	1
