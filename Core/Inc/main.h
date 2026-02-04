@@ -70,9 +70,9 @@ void Error_Handler(void);
 
 /* USER CODE BEGIN Private defines */
 #define AD7175_8_INIT
-#define NUM_PDs				5
-#define NUM_LEDs			3
-#define MAX_BRIGHTNESS		10
+#define NUM_PDs				7
+#define NUM_LEDs			7
+#define MAX_BRIGHTNESS		31
 
 #define MAX_DIGIT_24B		8		/* 0xFFFFFF = 16777215, 8 bytes on UART */
 #define TIMESTAMP_DIGITS	4		/* Wrap around at 9999 */
